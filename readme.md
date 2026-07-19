@@ -1,4 +1,4 @@
-# UIAPduino+SSD1306版 HOPMAN mini
+# UIAPduino+SSD1306版 LIFT mini
 
 モンスターを避けながら、全ての旗を取るとクリアーです。  
 リフトに乗ることで上の階に移動できます。
